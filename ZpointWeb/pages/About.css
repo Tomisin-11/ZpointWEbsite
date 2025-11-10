@@ -1,0 +1,371 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #1e293b;
+    }
+
+    .Logo-a{
+        text-decoration: none;
+    }
+
+    nav {
+      /* dark navy blue */
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 30px;
+        overflow: hidden;
+      top: 0;
+      margin-left: 50px;
+       margin-top: 10px;
+      z-index: 100;
+    }
+
+    /* === LOGO === */
+    .logo {
+      color: white;
+      font-size: 1.5rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .logo2 img {
+      height: 50px;
+      margin-right: 55px;
+    }
+
+    /* === NAV LINKS === */
+    .nav-links {
+      display: flex;
+      gap: 20px;
+       margin-right: 50px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #38bdf8; /* light blue on hover */
+    }
+
+    /* === HAMBURGER MENU === */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    /* === Hamburger to X Animation === */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+.hamburger span {
+  transition: all 0.3s ease;
+}
+
+
+    .hamburger span {
+      height: 3px;
+      width: 25px;
+      background: white;
+      margin: 4px 0;
+      border-radius: 2px;
+    }
+
+    /* === RESPONSIVENESS === */
+    /* === RESPONSIVENESS (added only) === */
+
+/* For tablets (≤1024px) */
+@media (max-width: 1024px) {
+  nav {
+    padding: 10px 20px;
+    margin-left: 20px;
+  }
+
+  .logo {
+    font-size: 1.3rem;
+  }
+
+  .logo2 {
+    margin-right: 40px;
+  }
+
+  .nav-links {
+    gap: 15px;
+    margin-right: 20px;
+  }
+}
+
+/* For smaller tablets and large phones (≤768px) */
+@media (max-width: 768px) {
+  nav {
+    margin: 0;
+    padding: 10px 15px;
+    justify-content: space-between;
+  }
+
+  .logo {
+    margin-left: 0;
+    font-size: 1.2rem;
+  }
+
+  .logo2 {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+   /* Hide the spans — we’ll use text instead */
+  .hamburger span {
+    display: none;
+  }
+
+  /* Use text "☰" and change to "X" when active */
+  .hamburger::before {
+    content: "☰";
+    font-size: 32px;
+    color: white;
+  }
+
+  .hamburger.active::before {
+    content: "✕"; /* Big X icon */
+    font-size: 32px;
+    color: white; /* light blue color for style */
+  }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background-color: #1e293b;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 15px 0;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    font-size: 1rem;
+  }
+}
+
+/* For mobile phones (≤480px) */
+@media (max-width: 480px) {
+  nav {
+    margin-top: 10px;
+    padding: 8px 10px;
+  }
+
+  .logo {
+    font-size: 1.5rem;
+    margin-left: 30px;
+  }
+
+  .nav-links {
+    top: 55px;
+    gap: 15px;
+  }
+
+  .nav-links a {
+    font-size: 0.95rem;
+  }
+
+  .hamburger span {
+    width: 20px;
+    margin-left: -50px;
+    
+  }
+}
+
+    .About-Section {
+         
+        margin-top: 80px;
+          border-radius: 10px;
+      box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+       
+       
+      font-family: sans-serif;
+       
+         height: 480px;
+         width: 1120px;
+         align-items: center;
+         justify-content: center;
+         margin-left: 80px;
+         
+    }
+
+
+    .About-Section-div{
+         margin-right: 25px;
+        margin-left: 25px;
+        
+    }
+
+    .About-Section h2{
+        color: white;
+        text-align: center;
+        margin-top: 10px;
+         
+    }
+    .About-Section-txt{
+        color: white;
+        justify-content: space-between;
+         margin-top: 40px;
+        font-size: 15px;
+        margin-left: 15px;
+    }
+
+    .dot{
+        color: #1e293b;
+    }
+     .Home-Section-img{
+     display: flex;
+    }
+
+    .Home-Section-img img{
+        margin-top: 30px;
+            margin-left: px;
+      height:350px;
+      width: 500px;
+    } 
+
+        .About-Section3 {
+         
+        margin-top: 80px;
+          border-radius: 10px;
+      box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+       
+        
+      font-family: sans-serif;
+       
+         height: 500px;
+         width: 1120px;
+       
+         margin-left: -25px;
+         
+    }
+
+    .About-Section-img img{
+      margin-top: 20px;
+      height: 150px;
+      width: 150px;
+      margin-left: 70px;
+      border-radius: 100px;
+    }
+
+    .About-Section-img h1{
+       font-size: 20px;
+      margin-left: 70px;
+      color: white;
+    }
+
+    .About-Section-img h1 span {
+      margin-left: -13px;
+    }
+
+
+    .About-Section3-div{
+         margin-right: 25px;
+        margin-left: 25px;
+        
+    }
+    
+.About-Section2 {
+         
+        margin-top: 80px;
+          border-radius: 10px;
+      box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+       
+       
+      font-family: sans-serif;
+       
+         height: 550px;
+         width: 1120px;
+         align-items: center;
+         justify-content: center;
+         margin-left: -20px;
+         
+    }
+
+    .About-Section-txt2 {
+      margin-top: 50px;
+      text-align: center;
+    }
+
+    .About-Section-h2 {
+      display: flex;
+      margin-top: 30px;
+      gap: 50px;
+    }
+
+    .Ceo{
+      display: flex;
+    }
+
+    .Fle {
+        margin-left:  100px;
+        margin-top: 65px;
+        color: white;
+        font-size: 19px;
+    }
+
+    .EDit{
+       display:flex ;
+       margin-left: 15px;
+       gap: 75px;
+        margin-top: 35px;
+        margin-bottom: -20px;
+        color: white;
+    }
+
+      .Ediy{ 
+        color: white;
+        gap: 20px;
+    }
+
+    .Ediy2{ 
+        margin-left: 25px;
+    }
+
+    iframe{
+        border-radius: 10px;
+        margin-top: 15px;
+        width: 97%;
+        margin-left: 20px;
+        margin-right: 25px;
+        margin-bottom: 50px;
+    }
+
+
+    .logo3 img {
+      height: 50px;
+      margin-top: 20px;
+      margin-bottom: -50px;
+      margin-left: 900px;
+    }
